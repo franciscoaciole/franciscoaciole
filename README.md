@@ -53,5 +53,4 @@ Estudante de Sistemas de Informação com foco em back-end. Construo aplicaçõe
 
 ### Atualmente
 
-- Estudando **Java** no Bootcamp Itaú, Java com Inteligência Artificial (DIO).
 - Cursando o **CS50**, de Harvard.
