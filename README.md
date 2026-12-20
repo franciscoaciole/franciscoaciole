@@ -1,25 +1,32 @@
 # Francisco Aciole
 
-**Desenvolvedor Back-end** · Sergipe, Brasil
+**Desenvolvedor Back-end** · Node.js · PostgreSQL · Sergipe, Brasil
 
-Estudante de Sistemas de Informação com foco em back-end. Construo aplicações web completas, da API ao deploy.
+Construo aplicações web completas, da API ao deploy, com código testado, seguro e rodando em produção.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/franciscoaciole-/)
+[![Finan+ online](https://img.shields.io/badge/Finan%2B-online-4ED9A0?style=for-the-badge)](https://meufinanmais.vercel.app)
 
 ---
 
-### Sobre
+### Projeto em destaque: Finan+
 
-- Curso **Sistemas de Informação** na Universidade Tiradentes (Unit).
-- Desenvolvi e mantenho em produção o **Finan+**, aplicação full stack com **API REST**, autenticação **JWT**, banco **PostgreSQL** e **testes automatizados** no GitHub Actions.
-- Trabalho com **Node.js, Express e Prisma** no back-end, e com **React e TypeScript** no front-end.
-- Busco **estágio ou vaga júnior** em desenvolvimento back-end, em regime **remoto**.
+[![Testes](https://github.com/franciscoaciole/controle-financeiro/actions/workflows/tests.yml/badge.svg)](https://github.com/franciscoaciole/controle-financeiro/actions/workflows/tests.yml)
 
-### Projetos
+App de controle financeiro pessoal, full stack e em produção. [Código](https://github.com/franciscoaciole/controle-financeiro) · [Abrir o app](https://meufinanmais.vercel.app)
+
+- **API REST** em Node.js, Express e Prisma, com **PostgreSQL** e autenticação **JWT**
+- **Lançamento em uma linha**: digitar `uber 25,90 ontem` já cria a transação com valor, data e categoria
+- **Importação de extrato** (OFX/CSV) com categorização automática e detecção de duplicados
+- **Resumo do mês com IA** (Google Gemini), com os valores calculados no servidor
+- **Segurança no back-end**: validação no servidor, limite de tentativas no login, helmet
+- **Testes automatizados** rodando no GitHub Actions a cada push
+- Layout responsivo e **instalável na tela de início** do celular
+
+### Outros projetos
 
 | Projeto | O que faz | Tecnologias |
 |---|---|---|
-| [**Finan+**](https://github.com/franciscoaciole/controle-financeiro) · [online](https://meufinanmais.vercel.app) | Controle financeiro pessoal em produção. Lançamento em uma linha, importação de extrato (OFX/CSV) com categorização automática e resumo do mês escrito por IA, com os valores conferidos no servidor. | Node.js, Express, Prisma, PostgreSQL, JWT, React, Google Gemini API |
 | [**Setup Gamer**](https://github.com/franciscoaciole/setup-gamer-landing) · [online](https://setupstore-fa.vercel.app) | Landing page de venda com foco em conversão via WhatsApp, com SEO e deploy na Vercel. | Next.js, React, TypeScript, Tailwind CSS |
 
 ### Tecnologias
@@ -53,4 +60,6 @@ Estudante de Sistemas de Informação com foco em back-end. Construo aplicaçõe
 
 ### Atualmente
 
-- Cursando o **CS50**, de Harvard.
+- Cursando o **CS50**, de Harvard
+- Graduação em **Sistemas de Informação** na Universidade Tiradentes (Unit), conclusão em 2028
+- Aberto a **estágio ou vaga júnior** em back-end, remoto ou em Aracaju
