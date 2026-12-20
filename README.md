@@ -62,4 +62,4 @@ App de controle financeiro pessoal, full stack e em produção. [Código](https:
 
 - Cursando o **CS50**, de Harvard
 - Graduação em **Sistemas de Informação** na Universidade Tiradentes (Unit), conclusão em 2028
-- Aberto a **estágio ou vaga júnior** em back-end, remoto ou em Aracaju
+- Aberto a **estágio ou vaga júnior** em back-end, remoto
