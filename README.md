@@ -1,11 +1,11 @@
 # Francisco Aciole
 
-**Desenvolvedor Back-end** · Node.js · PostgreSQL · Sergipe, Brasil
+**Desenvolvedor Back-end** · Node.js · PostgreSQL · Integração com IA (Gemini API) · Sergipe, Brasil
 
-Construo aplicações web completas, da API ao deploy, com código testado, seguro e rodando em produção.
+Construo aplicações web completas, da API ao deploy, usando IA no produto e no desenvolvimento, com código testado, seguro e rodando em produção.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/franciscoaciole-/)
-[![Finan+ online](https://img.shields.io/badge/Finan%2B-online-4ED9A0?style=for-the-badge)](https://meufinanmais.vercel.app)
+[![Finan+ online](https://img.shields.io/badge/Finan%2B-online-4ED9A0?style=for-the-badge)](https://meufinanmais.web.app)
 
 ---
 
@@ -13,12 +13,12 @@ Construo aplicações web completas, da API ao deploy, com código testado, segu
 
 [![Testes](https://github.com/franciscoaciole/controle-financeiro/actions/workflows/tests.yml/badge.svg)](https://github.com/franciscoaciole/controle-financeiro/actions/workflows/tests.yml)
 
-App de controle financeiro pessoal, full stack e em produção. [Código](https://github.com/franciscoaciole/controle-financeiro) · [Abrir o app](https://meufinanmais.vercel.app)
+App de controle financeiro pessoal, full stack e em produção. [Código](https://github.com/franciscoaciole/controle-financeiro) · [Abrir o app](https://meufinanmais.web.app)
 
 - **API REST** em Node.js, Express e Prisma, com **PostgreSQL** e autenticação **JWT**
 - **Lançamento em uma linha**: digitar `uber 25,90 ontem` já cria a transação com valor, data e categoria
 - **Importação de extrato** (OFX/CSV) com categorização automática e detecção de duplicados
-- **Resumo do mês com IA** (Google Gemini), com os valores calculados no servidor
+- **Resumo do mês com IA** (Google Gemini): o servidor calcula os valores e confere a resposta da IA, descartando número inventado
 - **Segurança no back-end**: validação no servidor, limite de tentativas no login, helmet
 - **Testes automatizados** rodando no GitHub Actions a cada push
 - Layout responsivo e **instalável na tela de início** do celular
