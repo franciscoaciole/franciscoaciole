@@ -1,6 +1,6 @@
 # Francisco Aciole
 
-**Desenvolvedor Back-end** · Node.js · PostgreSQL · Integração com IA (Gemini API) · Sergipe, Brasil
+**Desenvolvedor Full Stack** · Node.js · PostgreSQL · Integração com IA (Gemini API) · Sergipe, Brasil
 
 Construo aplicações web completas, da API ao deploy, usando IA no produto e no desenvolvimento, com código testado, seguro e rodando em produção.
 
@@ -62,4 +62,4 @@ App de controle financeiro pessoal, full stack e em produção. [Código](https:
 
 - Cursando o **CS50**, de Harvard
 - Graduação em **Sistemas de Informação** na Universidade Tiradentes (Unit), conclusão em 2028
-- Aberto a **estágio ou vaga júnior** em back-end, remoto
+- Aberto a **estágio ou vaga júnior** em full stack, remoto
