@@ -1,6 +1,6 @@
 # Francisco Aciole
 
-**Desenvolvedor Full Stack** · Node.js · PostgreSQL · Integração com IA (Gemini API) · Sergipe, Brasil
+**Desenvolvedor Full Stack** · Node.js · PostgreSQL · Integração com IA · Sergipe, Brasil
 
 Construo aplicações web completas, da API ao deploy, usando IA no produto e no desenvolvimento, com código testado, seguro e rodando em produção.
 
