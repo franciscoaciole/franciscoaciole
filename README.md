@@ -5,7 +5,7 @@
 Construo aplicações web completas, da API ao deploy, usando IA no produto e no desenvolvimento, com código testado, seguro e rodando em produção.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/franciscoaciole-/)
-[![Finan+ online](https://img.shields.io/badge/Finan%2B-online-4ED9A0?style=for-the-badge)](https://meufinanmais.web.app)
+[![Finan+ demo](https://img.shields.io/badge/Finan%2B-ver_demo-4ED9A0?style=for-the-badge)](https://meufinanmais.web.app/demo)
 
 ---
 
@@ -13,21 +13,22 @@ Construo aplicações web completas, da API ao deploy, usando IA no produto e no
 
 [![Testes](https://github.com/franciscoaciole/controle-financeiro/actions/workflows/tests.yml/badge.svg)](https://github.com/franciscoaciole/controle-financeiro/actions/workflows/tests.yml)
 
-App de controle financeiro pessoal, full stack e em produção. [Código](https://github.com/franciscoaciole/controle-financeiro) · [Abrir o app](https://meufinanmais.web.app)
+Controle financeiro pessoal, full stack e em produção, feito para registrar gastos em segundos, sem digitar. [Ver demo, sem cadastro](https://meufinanmais.web.app/demo) · [Código](https://github.com/franciscoaciole/controle-financeiro)
 
 - **API REST** em Node.js, Express e Prisma, com **PostgreSQL** e autenticação **JWT**
-- **Lançamento em uma linha**: digitar `uber 25,90 ontem` já cria a transação com valor, data e categoria
-- **Importação de extrato** (OFX/CSV) com categorização automática e detecção de duplicados
-- **Resumo do mês com IA** (Google Gemini): o servidor calcula os valores e confere a resposta da IA, descartando número inventado
+- **Registro por voz**: falar "gastei 25 no uber" já vira lançamento, com teclado de botões como alternativa
+- **Leitura de comprovante**: print, foto ou PDF de Pix lido no próprio aparelho (OCR)
+- **Importação de extrato** (OFX/CSV) com aviso de lançamentos repetidos
+- **Resumo do mês com IA**: os valores são conferidos antes de o texto aparecer na tela
+- **Três idiomas**: português, inglês e espanhol, inclusive na voz e nos comprovantes
 - **Segurança no back-end**: validação no servidor, limite de tentativas no login, helmet
-- **Testes automatizados** rodando no GitHub Actions a cada push
-- Layout responsivo e **instalável na tela de início** do celular
+- **Testes automatizados** e deploy pelo GitHub Actions
 
 ### Outros projetos
 
 | Projeto | O que faz | Tecnologias |
 |---|---|---|
-| [**Setup Gamer**](https://github.com/franciscoaciole/setup-gamer-landing) · [online](https://setupstore-fa.vercel.app) | Landing page de venda com foco em conversão via WhatsApp, com SEO e deploy na Vercel. | Next.js, React, TypeScript, Tailwind CSS |
+| [**Vitrine**](https://github.com/franciscoaciole/vitrine-landing) · [online](https://vitrine-fa.vercel.app) | Template de landing page que leva o visitante ao WhatsApp. Troca de produto na hora, três idiomas, SEO, testes e integração contínua. | Next.js, React, TypeScript, Tailwind CSS, Vitest |
 
 ### Tecnologias
 
@@ -55,6 +56,7 @@ App de controle financeiro pessoal, full stack e em produção. [Código](https:
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
 
